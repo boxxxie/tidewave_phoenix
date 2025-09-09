@@ -7,11 +7,7 @@ defmodule Tidewave.MCP.Tools.Hex do
     [
       %{
         name: "search_package_docs",
-        description: """
-        Searches Hex documentation for the project's dependencies or a list of packages.
-
-        If you're trying to get documentation for a specific module or function, first try the `project_eval` tool with the `h` helper.
-        """,
+        description: "Search documentation across Phoenix, Ecto, LiveView and other Hex packages. Use when get_docs fails or for broader searches",
         inputSchema: %{
           type: "object",
           required: ["q"],

@@ -5,11 +5,7 @@ defmodule Tidewave.MCP.Tools.Logs do
     [
       %{
         name: "get_logs",
-        description: """
-        Returns all log output, excluding logs that were caused by other tool calls.
-
-        Use this tool to check for request logs or potentially logged errors.
-        """,
+        description: "Returns log output for Phoenix requests, DB queries, errors, and app logs",
         inputSchema: %{
           type: "object",
           required: ["tail"],

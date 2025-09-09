@@ -7,17 +7,7 @@ defmodule Tidewave.MCP.Tools.Source do
     [
       %{
         name: "get_source_location",
-        description: """
-        Returns the source location for the given reference.
-
-        This works for modules in the current project, as well as dependencies,
-        but not for modules included in Elixir itself.
-
-        This tool only works if you know the `Module`, `Module.function`, or `Module.function/arity` that is being targeted.
-        If that is the case, prefer this tool over grepping the file system.
-
-        You can also use "dep:PACKAGE_NAME" to get the location of a specific dependency package.
-        """,
+        description: "Get file path and line number for modules, functions, or dependencies. Use instead of grep when you know the exact reference",
         inputSchema: %{
           type: "object",
           required: ["reference"],
@@ -33,13 +23,7 @@ defmodule Tidewave.MCP.Tools.Source do
       },
       %{
         name: "get_docs",
-        description: """
-        Returns the documentation for the given reference.
-
-        This works for modules and functions in the current project, as well as dependencies.
-        The reference can be a module name, a Module.function or Module.function/arity.
-        You may also prepend a "c:" to the reference to get docs for a callback.
-        """,
+        description: "Get documentation and examples for modules, functions, macros, and callbacks. Alternative to web search for library docs",
         inputSchema: %{
           type: "object",
           required: ["reference"],

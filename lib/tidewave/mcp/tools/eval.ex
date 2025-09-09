@@ -9,20 +9,7 @@ defmodule Tidewave.MCP.Tools.Eval do
     [
       %{
         name: "project_eval",
-        description: """
-        Evaluates Elixir code in the context of the project.
-
-        The current Elixir version is: #{System.version()}
-
-        Use this tool every time you need to evaluate Elixir code,
-        including to test the behaviour of a function or to debug
-        something. The tool also returns anything written to standard
-        output. DO NOT use shell tools to evaluate Elixir code.
-
-        It also includes IEx helpers in the evaluation context.
-        For example, to get all functions in a module, call
-        `exports(String)`.
-        """,
+        description: "Execute Elixir code, test functions, debug issues, inspect data. Use instead of shell. Includes IEx helpers like h() and i(). Elixir #{System.version()}",
         inputSchema: %{
           type: "object",
           required: ["code"],
